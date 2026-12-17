@@ -942368,5 +942368,1281 @@
     "semanticMethod": "node-modules",
     "logPath": "logs/89f2d789c9905a38e932bc71b63d97d88821693afb4d2158bfd6f502044791bc-23c99c15e8e6.log",
     "createdAt": "2026-12-11T19:47:09.908Z"
+  },
+  {
+    "protocol": "frozen-install-v2",
+    "inputHashes": {
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "88818e6e51b71df8b8120ce055aeb14e3fdccc193f10d1ba65bc0e3b294ed5fc"
+    },
+    "id": "281c2a5c25a6495d22c20beb82fa5a604fd00ded639811ae3aff8616acfe2c9a-3903135d6344",
+    "key": "281c2a5c25a6495d22c20beb82fa5a604fd00ded639811ae3aff8616acfe2c9a",
+    "manager": "pnpm",
+    "version": "12.30.1",
+    "actualVersion": "12.30.1",
+    "node": "24.22.3",
+    "nodeIntegrity": "sha256-p+wbN+b/nRh+QZjFtt+aTrHHTdMYBPs7rFXMTOyhrAE=",
+    "nodeArch": "x64",
+    "toolIntegrity": "sha512-0JdxXTt7A5M0KP4GdNvOvY/rpz0IoF2eAoATiEa0rv7PVti/gJ/KDNfnNi8o4Wy1/dX82e/9W0QmnamJXUrHqQ==",
+    "native": {
+      "package": "@pnpm/exe.linux-x64",
+      "version": "12.30.1",
+      "metadataUrl": "https://registry.npmjs.org/%40pnpm%2Fexe.linux-x64/12.30.1",
+      "url": "https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.30.1.tgz",
+      "integrity": "sha512-WMPwIwsKex7d1yHcJt+cbaDV3cgqG26kVf3+0D4lk0UbjdPwi2OpTh2lj7XaeC9yLvcY4ymwwDaK6P+TLrP5aQ==",
+      "binarySha256": "290f96d4f3d789084fac82d9d5e48d7572bc68c3dfffca2480b974a25672e67c"
+    },
+    "toolUrl": "https://registry.npmjs.org/pnpm/-/pnpm-12.30.1.tgz",
+    "platform": "linux",
+    "arch": "x64",
+    "fixtureId": "pnpm-lock-v9",
+    "fixtureHash": "8c30fb852f2cfc659d26646a8b168d84138dd215f1dded318371ea2139a74dd9",
+    "command": [
+      "install",
+      "--frozen-lockfile",
+      "--ignore-scripts"
+    ],
+    "environment": {
+      "npm_config_auto_install_peers": "true",
+      "npm_config_exclude_links_from_lockfile": "false"
+    },
+    "status": "pass",
+    "exitCode": 0,
+    "beforeHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "88818e6e51b71df8b8120ce055aeb14e3fdccc193f10d1ba65bc0e3b294ed5fc",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "afterHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "88818e6e51b71df8b8120ce055aeb14e3fdccc193f10d1ba65bc0e3b294ed5fc",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "installed": {
+      "is-number": "7.0.0"
+    },
+    "requestedDependencies": {
+      "is-number": "7.0.0"
+    },
+    "semantic": true,
+    "semanticMethod": "node-modules",
+    "frozenControl": {
+      "protocol": "frozen-install-v2",
+      "inputHashes": {
+        "package.json": "310eda135cb267d11cf80fbea1532bae8fb58fc70a261b09f0137d93065dd1b1",
+        "pnpm-lock.yaml": "88818e6e51b71df8b8120ce055aeb14e3fdccc193f10d1ba65bc0e3b294ed5fc"
+      },
+      "id": "dd6d66f4dba95554bb3b6f2777e17f98efcdce01c95ddede5e01c4781557f3b9-af32f09f955a",
+      "key": "dd6d66f4dba95554bb3b6f2777e17f98efcdce01c95ddede5e01c4781557f3b9",
+      "manager": "pnpm",
+      "version": "12.30.1",
+      "actualVersion": "12.30.1",
+      "node": "24.22.3",
+      "nodeIntegrity": "sha256-p+wbN+b/nRh+QZjFtt+aTrHHTdMYBPs7rFXMTOyhrAE=",
+      "nodeArch": "x64",
+      "toolIntegrity": "sha512-0JdxXTt7A5M0KP4GdNvOvY/rpz0IoF2eAoATiEa0rv7PVti/gJ/KDNfnNi8o4Wy1/dX82e/9W0QmnamJXUrHqQ==",
+      "native": {
+        "package": "@pnpm/exe.linux-x64",
+        "version": "12.30.1",
+        "metadataUrl": "https://registry.npmjs.org/%40pnpm%2Fexe.linux-x64/12.30.1",
+        "url": "https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.30.1.tgz",
+        "integrity": "sha512-WMPwIwsKex7d1yHcJt+cbaDV3cgqG26kVf3+0D4lk0UbjdPwi2OpTh2lj7XaeC9yLvcY4ymwwDaK6P+TLrP5aQ==",
+        "binarySha256": "290f96d4f3d789084fac82d9d5e48d7572bc68c3dfffca2480b974a25672e67c"
+      },
+      "toolUrl": "https://registry.npmjs.org/pnpm/-/pnpm-12.30.1.tgz",
+      "platform": "linux",
+      "arch": "x64",
+      "fixtureId": "pnpm-lock-v9:frozen-control",
+      "fixtureHash": "3d72d107313474bbf1e2bda0df52ec438e1cfd9a9127fb236c64b20153bf971b",
+      "command": [
+        "install",
+        "--frozen-lockfile",
+        "--ignore-scripts"
+      ],
+      "environment": {
+        "npm_config_auto_install_peers": "true",
+        "npm_config_exclude_links_from_lockfile": "false"
+      },
+      "status": "incompatible",
+      "exitCode": 1,
+      "beforeHashes": {
+        "npm-shrinkwrap.json": "<missing>",
+        "package-lock.json": "<missing>",
+        "package.json": "310eda135cb267d11cf80fbea1532bae8fb58fc70a261b09f0137d93065dd1b1",
+        "pnpm-lock.yaml": "88818e6e51b71df8b8120ce055aeb14e3fdccc193f10d1ba65bc0e3b294ed5fc",
+        "shrinkwrap.yaml": "<missing>",
+        "yarn.lock": "<missing>"
+      },
+      "afterHashes": {
+        "npm-shrinkwrap.json": "<missing>",
+        "package-lock.json": "<missing>",
+        "package.json": "310eda135cb267d11cf80fbea1532bae8fb58fc70a261b09f0137d93065dd1b1",
+        "pnpm-lock.yaml": "88818e6e51b71df8b8120ce055aeb14e3fdccc193f10d1ba65bc0e3b294ed5fc",
+        "shrinkwrap.yaml": "<missing>",
+        "yarn.lock": "<missing>"
+      },
+      "installed": {
+        "is-number": "<missing>"
+      },
+      "requestedDependencies": {
+        "is-number": "6.0.0"
+      },
+      "semantic": false,
+      "semanticMethod": "node-modules",
+      "logPath": "logs/dd6d66f4dba95554bb3b6f2777e17f98efcdce01c95ddede5e01c4781557f3b9-af32f09f955a.log",
+      "createdAt": "2026-12-17T10:00:56.127Z"
+    },
+    "logPath": "logs/281c2a5c25a6495d22c20beb82fa5a604fd00ded639811ae3aff8616acfe2c9a-3903135d6344.log",
+    "createdAt": "2026-12-17T10:00:56.129Z"
+  },
+  {
+    "protocol": "frozen-install-v2",
+    "inputHashes": {
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "5e3f2d4412ae62a0435b775304ec09e5abf662d00c3c73bcb3ef16298e59f3f9"
+    },
+    "id": "1fee53b8e84d073fb7db3075cc960cdf2673378de678d13c5d3c1e9c4daf956f-ddd897bf0e01",
+    "key": "1fee53b8e84d073fb7db3075cc960cdf2673378de678d13c5d3c1e9c4daf956f",
+    "manager": "pnpm",
+    "version": "12.30.1",
+    "actualVersion": "12.30.1",
+    "node": "24.22.3",
+    "nodeIntegrity": "sha256-p+wbN+b/nRh+QZjFtt+aTrHHTdMYBPs7rFXMTOyhrAE=",
+    "nodeArch": "x64",
+    "toolIntegrity": "sha512-0JdxXTt7A5M0KP4GdNvOvY/rpz0IoF2eAoATiEa0rv7PVti/gJ/KDNfnNi8o4Wy1/dX82e/9W0QmnamJXUrHqQ==",
+    "native": {
+      "package": "@pnpm/exe.linux-x64",
+      "version": "12.30.1",
+      "metadataUrl": "https://registry.npmjs.org/%40pnpm%2Fexe.linux-x64/12.30.1",
+      "url": "https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.30.1.tgz",
+      "integrity": "sha512-WMPwIwsKex7d1yHcJt+cbaDV3cgqG26kVf3+0D4lk0UbjdPwi2OpTh2lj7XaeC9yLvcY4ymwwDaK6P+TLrP5aQ==",
+      "binarySha256": "290f96d4f3d789084fac82d9d5e48d7572bc68c3dfffca2480b974a25672e67c"
+    },
+    "toolUrl": "https://registry.npmjs.org/pnpm/-/pnpm-12.30.1.tgz",
+    "platform": "linux",
+    "arch": "x64",
+    "fixtureId": "pnpm-lock-v5.4",
+    "fixtureHash": "ecb1edf3cdedff19c6ed5d5c5ea8babc6c1a8d5d8fafd058218c3ccb73839ba1",
+    "command": [
+      "install",
+      "--frozen-lockfile",
+      "--ignore-scripts"
+    ],
+    "status": "incompatible",
+    "exitCode": 1,
+    "beforeHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "5e3f2d4412ae62a0435b775304ec09e5abf662d00c3c73bcb3ef16298e59f3f9",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "afterHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "5e3f2d4412ae62a0435b775304ec09e5abf662d00c3c73bcb3ef16298e59f3f9",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "installed": {
+      "is-number": "<missing>"
+    },
+    "requestedDependencies": {
+      "is-number": "7.0.0"
+    },
+    "semantic": false,
+    "semanticMethod": "node-modules",
+    "logPath": "logs/1fee53b8e84d073fb7db3075cc960cdf2673378de678d13c5d3c1e9c4daf956f-ddd897bf0e01.log",
+    "createdAt": "2026-12-17T10:00:58.492Z"
+  },
+  {
+    "protocol": "frozen-install-v2",
+    "inputHashes": {
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "fe3950ed138759ebbed9cfee916be8f76a5e9bbfe2b5c19b36fc59f8a2665ee8"
+    },
+    "id": "95ae5371e8cc6e1bd45266928810246678063f7647f6136ed420099bbf1c4e6d-67b3e0c2dab1",
+    "key": "95ae5371e8cc6e1bd45266928810246678063f7647f6136ed420099bbf1c4e6d",
+    "manager": "pnpm",
+    "version": "12.30.1",
+    "actualVersion": "12.30.1",
+    "node": "24.22.3",
+    "nodeIntegrity": "sha256-p+wbN+b/nRh+QZjFtt+aTrHHTdMYBPs7rFXMTOyhrAE=",
+    "nodeArch": "x64",
+    "toolIntegrity": "sha512-0JdxXTt7A5M0KP4GdNvOvY/rpz0IoF2eAoATiEa0rv7PVti/gJ/KDNfnNi8o4Wy1/dX82e/9W0QmnamJXUrHqQ==",
+    "native": {
+      "package": "@pnpm/exe.linux-x64",
+      "version": "12.30.1",
+      "metadataUrl": "https://registry.npmjs.org/%40pnpm%2Fexe.linux-x64/12.30.1",
+      "url": "https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.30.1.tgz",
+      "integrity": "sha512-WMPwIwsKex7d1yHcJt+cbaDV3cgqG26kVf3+0D4lk0UbjdPwi2OpTh2lj7XaeC9yLvcY4ymwwDaK6P+TLrP5aQ==",
+      "binarySha256": "290f96d4f3d789084fac82d9d5e48d7572bc68c3dfffca2480b974a25672e67c"
+    },
+    "toolUrl": "https://registry.npmjs.org/pnpm/-/pnpm-12.30.1.tgz",
+    "platform": "linux",
+    "arch": "x64",
+    "fixtureId": "pnpm-lock-v6",
+    "fixtureHash": "edd6448e86df1228057908002338d7c9f7540a097818bee398dfd46a065c2f16",
+    "command": [
+      "install",
+      "--frozen-lockfile",
+      "--ignore-scripts"
+    ],
+    "environment": {
+      "npm_config_auto_install_peers": "true",
+      "npm_config_exclude_links_from_lockfile": "false"
+    },
+    "status": "incompatible",
+    "exitCode": 1,
+    "beforeHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "fe3950ed138759ebbed9cfee916be8f76a5e9bbfe2b5c19b36fc59f8a2665ee8",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "afterHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "fe3950ed138759ebbed9cfee916be8f76a5e9bbfe2b5c19b36fc59f8a2665ee8",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "installed": {
+      "is-number": "<missing>"
+    },
+    "requestedDependencies": {
+      "is-number": "7.0.0"
+    },
+    "semantic": false,
+    "semanticMethod": "node-modules",
+    "logPath": "logs/95ae5371e8cc6e1bd45266928810246678063f7647f6136ed420099bbf1c4e6d-67b3e0c2dab1.log",
+    "createdAt": "2026-12-17T10:01:00.920Z"
+  },
+  {
+    "protocol": "frozen-install-v2",
+    "inputHashes": {
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "3d6acb3ce497ed762dd37793632ca8b12a073e8ae0fd4a8c4789282da823642d"
+    },
+    "id": "2b874724d6b73df4cac531fa31ca4d15c35cc17a632aaa2a569b86ba7e2d03b9-c4bae3e453d8",
+    "key": "2b874724d6b73df4cac531fa31ca4d15c35cc17a632aaa2a569b86ba7e2d03b9",
+    "manager": "pnpm",
+    "version": "12.30.1",
+    "actualVersion": "12.30.1",
+    "node": "24.22.3",
+    "nodeIntegrity": "sha256-p+wbN+b/nRh+QZjFtt+aTrHHTdMYBPs7rFXMTOyhrAE=",
+    "nodeArch": "x64",
+    "toolIntegrity": "sha512-0JdxXTt7A5M0KP4GdNvOvY/rpz0IoF2eAoATiEa0rv7PVti/gJ/KDNfnNi8o4Wy1/dX82e/9W0QmnamJXUrHqQ==",
+    "native": {
+      "package": "@pnpm/exe.linux-x64",
+      "version": "12.30.1",
+      "metadataUrl": "https://registry.npmjs.org/%40pnpm%2Fexe.linux-x64/12.30.1",
+      "url": "https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.30.1.tgz",
+      "integrity": "sha512-WMPwIwsKex7d1yHcJt+cbaDV3cgqG26kVf3+0D4lk0UbjdPwi2OpTh2lj7XaeC9yLvcY4ymwwDaK6P+TLrP5aQ==",
+      "binarySha256": "290f96d4f3d789084fac82d9d5e48d7572bc68c3dfffca2480b974a25672e67c"
+    },
+    "toolUrl": "https://registry.npmjs.org/pnpm/-/pnpm-12.30.1.tgz",
+    "platform": "linux",
+    "arch": "x64",
+    "fixtureId": "pnpm-lock-v5.1",
+    "fixtureHash": "b4bdfb10affdbed1163f60592c3e9ee5c20243a3abef6829e7455291d1ba9d8e",
+    "command": [
+      "install",
+      "--frozen-lockfile",
+      "--ignore-scripts"
+    ],
+    "status": "incompatible",
+    "exitCode": 1,
+    "beforeHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "3d6acb3ce497ed762dd37793632ca8b12a073e8ae0fd4a8c4789282da823642d",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "afterHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "3d6acb3ce497ed762dd37793632ca8b12a073e8ae0fd4a8c4789282da823642d",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "installed": {
+      "is-number": "<missing>"
+    },
+    "requestedDependencies": {
+      "is-number": "7.0.0"
+    },
+    "semantic": false,
+    "semanticMethod": "node-modules",
+    "logPath": "logs/2b874724d6b73df4cac531fa31ca4d15c35cc17a632aaa2a569b86ba7e2d03b9-c4bae3e453d8.log",
+    "createdAt": "2026-12-17T10:01:03.236Z"
+  },
+  {
+    "protocol": "frozen-install-v2",
+    "inputHashes": {
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "285513812a4ee5b00420be373851bebdf2e43c42064465758305aa0653221381"
+    },
+    "id": "af184446bcf2fb042cb9bbe41895a8d29f9a20e6cedad31536f9a6326a105785-10faa80542e2",
+    "key": "af184446bcf2fb042cb9bbe41895a8d29f9a20e6cedad31536f9a6326a105785",
+    "manager": "pnpm",
+    "version": "12.30.1",
+    "actualVersion": "12.30.1",
+    "node": "24.22.3",
+    "nodeIntegrity": "sha256-p+wbN+b/nRh+QZjFtt+aTrHHTdMYBPs7rFXMTOyhrAE=",
+    "nodeArch": "x64",
+    "toolIntegrity": "sha512-0JdxXTt7A5M0KP4GdNvOvY/rpz0IoF2eAoATiEa0rv7PVti/gJ/KDNfnNi8o4Wy1/dX82e/9W0QmnamJXUrHqQ==",
+    "native": {
+      "package": "@pnpm/exe.linux-x64",
+      "version": "12.30.1",
+      "metadataUrl": "https://registry.npmjs.org/%40pnpm%2Fexe.linux-x64/12.30.1",
+      "url": "https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.30.1.tgz",
+      "integrity": "sha512-WMPwIwsKex7d1yHcJt+cbaDV3cgqG26kVf3+0D4lk0UbjdPwi2OpTh2lj7XaeC9yLvcY4ymwwDaK6P+TLrP5aQ==",
+      "binarySha256": "290f96d4f3d789084fac82d9d5e48d7572bc68c3dfffca2480b974a25672e67c"
+    },
+    "toolUrl": "https://registry.npmjs.org/pnpm/-/pnpm-12.30.1.tgz",
+    "platform": "linux",
+    "arch": "x64",
+    "fixtureId": "pnpm-lock-v5",
+    "fixtureHash": "d0da47a7436491941e820e8de3ec5a4df7afa6f0b21a1f0ed0842770f7b2ccb5",
+    "command": [
+      "install",
+      "--frozen-lockfile",
+      "--ignore-scripts"
+    ],
+    "status": "incompatible",
+    "exitCode": 1,
+    "beforeHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "285513812a4ee5b00420be373851bebdf2e43c42064465758305aa0653221381",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "afterHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "285513812a4ee5b00420be373851bebdf2e43c42064465758305aa0653221381",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "installed": {
+      "is-number": "<missing>"
+    },
+    "requestedDependencies": {
+      "is-number": "7.0.0"
+    },
+    "semantic": false,
+    "semanticMethod": "node-modules",
+    "logPath": "logs/af184446bcf2fb042cb9bbe41895a8d29f9a20e6cedad31536f9a6326a105785-10faa80542e2.log",
+    "createdAt": "2026-12-17T10:01:05.561Z"
+  },
+  {
+    "protocol": "frozen-install-v2",
+    "inputHashes": {
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "fb5da6bf6b1c333f3d42c37ffec31d4c373326c48402fd2685493184d63b6df7"
+    },
+    "id": "aed6eaaa802c6ac73fea4546621cc19da561356cecf15a67a48da88ad9e0da44-febee7846681",
+    "key": "aed6eaaa802c6ac73fea4546621cc19da561356cecf15a67a48da88ad9e0da44",
+    "manager": "pnpm",
+    "version": "12.30.1",
+    "actualVersion": "12.30.1",
+    "node": "24.22.3",
+    "nodeIntegrity": "sha256-p+wbN+b/nRh+QZjFtt+aTrHHTdMYBPs7rFXMTOyhrAE=",
+    "nodeArch": "x64",
+    "toolIntegrity": "sha512-0JdxXTt7A5M0KP4GdNvOvY/rpz0IoF2eAoATiEa0rv7PVti/gJ/KDNfnNi8o4Wy1/dX82e/9W0QmnamJXUrHqQ==",
+    "native": {
+      "package": "@pnpm/exe.linux-x64",
+      "version": "12.30.1",
+      "metadataUrl": "https://registry.npmjs.org/%40pnpm%2Fexe.linux-x64/12.30.1",
+      "url": "https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.30.1.tgz",
+      "integrity": "sha512-WMPwIwsKex7d1yHcJt+cbaDV3cgqG26kVf3+0D4lk0UbjdPwi2OpTh2lj7XaeC9yLvcY4ymwwDaK6P+TLrP5aQ==",
+      "binarySha256": "290f96d4f3d789084fac82d9d5e48d7572bc68c3dfffca2480b974a25672e67c"
+    },
+    "toolUrl": "https://registry.npmjs.org/pnpm/-/pnpm-12.30.1.tgz",
+    "platform": "linux",
+    "arch": "x64",
+    "fixtureId": "pnpm-lock-v5.2",
+    "fixtureHash": "43c60a332bc122e0e886b7c1ae717404784f255777b249548e178533982288eb",
+    "command": [
+      "install",
+      "--frozen-lockfile",
+      "--ignore-scripts"
+    ],
+    "status": "incompatible",
+    "exitCode": 1,
+    "beforeHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "fb5da6bf6b1c333f3d42c37ffec31d4c373326c48402fd2685493184d63b6df7",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "afterHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "fb5da6bf6b1c333f3d42c37ffec31d4c373326c48402fd2685493184d63b6df7",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "installed": {
+      "is-number": "<missing>"
+    },
+    "requestedDependencies": {
+      "is-number": "7.0.0"
+    },
+    "semantic": false,
+    "semanticMethod": "node-modules",
+    "logPath": "logs/aed6eaaa802c6ac73fea4546621cc19da561356cecf15a67a48da88ad9e0da44-febee7846681.log",
+    "createdAt": "2026-12-17T10:01:08.037Z"
+  },
+  {
+    "protocol": "frozen-install-v2",
+    "inputHashes": {
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "fba10415bdb3a94a007223eef25742d89764fea8dd8b3041d59fa9c1558dbd65"
+    },
+    "id": "dee04a3465f0fc60f060793db9be803eca7fec44d8e7068cd87d03817258330c-ed42fbe24b09",
+    "key": "dee04a3465f0fc60f060793db9be803eca7fec44d8e7068cd87d03817258330c",
+    "manager": "pnpm",
+    "version": "12.30.1",
+    "actualVersion": "12.30.1",
+    "node": "24.22.3",
+    "nodeIntegrity": "sha256-p+wbN+b/nRh+QZjFtt+aTrHHTdMYBPs7rFXMTOyhrAE=",
+    "nodeArch": "x64",
+    "toolIntegrity": "sha512-0JdxXTt7A5M0KP4GdNvOvY/rpz0IoF2eAoATiEa0rv7PVti/gJ/KDNfnNi8o4Wy1/dX82e/9W0QmnamJXUrHqQ==",
+    "native": {
+      "package": "@pnpm/exe.linux-x64",
+      "version": "12.30.1",
+      "metadataUrl": "https://registry.npmjs.org/%40pnpm%2Fexe.linux-x64/12.30.1",
+      "url": "https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.30.1.tgz",
+      "integrity": "sha512-WMPwIwsKex7d1yHcJt+cbaDV3cgqG26kVf3+0D4lk0UbjdPwi2OpTh2lj7XaeC9yLvcY4ymwwDaK6P+TLrP5aQ==",
+      "binarySha256": "290f96d4f3d789084fac82d9d5e48d7572bc68c3dfffca2480b974a25672e67c"
+    },
+    "toolUrl": "https://registry.npmjs.org/pnpm/-/pnpm-12.30.1.tgz",
+    "platform": "linux",
+    "arch": "x64",
+    "fixtureId": "pnpm-lock-v5.3",
+    "fixtureHash": "50ef45f729117b928aed819fdac5dba3950f3d7eaf597456d43c4b433ee0daad",
+    "command": [
+      "install",
+      "--frozen-lockfile",
+      "--ignore-scripts"
+    ],
+    "status": "incompatible",
+    "exitCode": 1,
+    "beforeHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "fba10415bdb3a94a007223eef25742d89764fea8dd8b3041d59fa9c1558dbd65",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "afterHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "fba10415bdb3a94a007223eef25742d89764fea8dd8b3041d59fa9c1558dbd65",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "installed": {
+      "is-number": "<missing>"
+    },
+    "requestedDependencies": {
+      "is-number": "7.0.0"
+    },
+    "semantic": false,
+    "semanticMethod": "node-modules",
+    "logPath": "logs/dee04a3465f0fc60f060793db9be803eca7fec44d8e7068cd87d03817258330c-ed42fbe24b09.log",
+    "createdAt": "2026-12-17T10:01:10.391Z"
+  },
+  {
+    "protocol": "frozen-install-v2",
+    "inputHashes": {
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "shrinkwrap.yaml": "679ab56747eebf235f2eca77806bf6630a8cc218dab967b470a84a4cd8ab088d"
+    },
+    "id": "dfe18f24a67c2c5af09829d9e7d29088b1702ad79e57b57b8207560808c71569-f8e2c8d1f930",
+    "key": "dfe18f24a67c2c5af09829d9e7d29088b1702ad79e57b57b8207560808c71569",
+    "manager": "pnpm",
+    "version": "12.30.1",
+    "actualVersion": "12.30.1",
+    "node": "24.22.3",
+    "nodeIntegrity": "sha256-p+wbN+b/nRh+QZjFtt+aTrHHTdMYBPs7rFXMTOyhrAE=",
+    "nodeArch": "x64",
+    "toolIntegrity": "sha512-0JdxXTt7A5M0KP4GdNvOvY/rpz0IoF2eAoATiEa0rv7PVti/gJ/KDNfnNi8o4Wy1/dX82e/9W0QmnamJXUrHqQ==",
+    "native": {
+      "package": "@pnpm/exe.linux-x64",
+      "version": "12.30.1",
+      "metadataUrl": "https://registry.npmjs.org/%40pnpm%2Fexe.linux-x64/12.30.1",
+      "url": "https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.30.1.tgz",
+      "integrity": "sha512-WMPwIwsKex7d1yHcJt+cbaDV3cgqG26kVf3+0D4lk0UbjdPwi2OpTh2lj7XaeC9yLvcY4ymwwDaK6P+TLrP5aQ==",
+      "binarySha256": "290f96d4f3d789084fac82d9d5e48d7572bc68c3dfffca2480b974a25672e67c"
+    },
+    "toolUrl": "https://registry.npmjs.org/pnpm/-/pnpm-12.30.1.tgz",
+    "platform": "linux",
+    "arch": "x64",
+    "fixtureId": "pnpm-legacy-shrinkwrap-v3",
+    "fixtureHash": "e794d9bdc7cf680854babb065a72502aa8505e46e6b68f9f63ba29803518282b",
+    "command": [
+      "install",
+      "--frozen-lockfile",
+      "--ignore-scripts"
+    ],
+    "status": "incompatible",
+    "exitCode": 1,
+    "beforeHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "<missing>",
+      "shrinkwrap.yaml": "679ab56747eebf235f2eca77806bf6630a8cc218dab967b470a84a4cd8ab088d",
+      "yarn.lock": "<missing>"
+    },
+    "afterHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "<missing>",
+      "shrinkwrap.yaml": "679ab56747eebf235f2eca77806bf6630a8cc218dab967b470a84a4cd8ab088d",
+      "yarn.lock": "<missing>"
+    },
+    "installed": {
+      "is-number": "<missing>"
+    },
+    "requestedDependencies": {
+      "is-number": "7.0.0"
+    },
+    "semantic": false,
+    "semanticMethod": "node-modules",
+    "logPath": "logs/dfe18f24a67c2c5af09829d9e7d29088b1702ad79e57b57b8207560808c71569-f8e2c8d1f930.log",
+    "createdAt": "2026-12-17T10:01:12.734Z"
+  },
+  {
+    "protocol": "frozen-install-v2",
+    "inputHashes": {
+      ".npmrc": "4344b6884ac4c1023afd5347c8a0edcc0a92619aaf40fde9e34c167482685665",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-workspace.yaml": "d115dc6c83ba283a7d17146ad456056f3f70b003edb8c312a52880b48b034001",
+      "shrinkwrap.yaml": "5d072db61014bfb7d96154a8d2538f850adc41a0706463a302cb9194b115612f"
+    },
+    "id": "c4828bcd7007830254b303f4d2013d1a65ee544d111f4efdbf3ca18bb79ebd23-a66547e52e3d",
+    "key": "c4828bcd7007830254b303f4d2013d1a65ee544d111f4efdbf3ca18bb79ebd23",
+    "manager": "pnpm",
+    "version": "12.30.1",
+    "actualVersion": "12.30.1",
+    "node": "24.22.3",
+    "nodeIntegrity": "sha256-p+wbN+b/nRh+QZjFtt+aTrHHTdMYBPs7rFXMTOyhrAE=",
+    "nodeArch": "x64",
+    "toolIntegrity": "sha512-0JdxXTt7A5M0KP4GdNvOvY/rpz0IoF2eAoATiEa0rv7PVti/gJ/KDNfnNi8o4Wy1/dX82e/9W0QmnamJXUrHqQ==",
+    "native": {
+      "package": "@pnpm/exe.linux-x64",
+      "version": "12.30.1",
+      "metadataUrl": "https://registry.npmjs.org/%40pnpm%2Fexe.linux-x64/12.30.1",
+      "url": "https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.30.1.tgz",
+      "integrity": "sha512-WMPwIwsKex7d1yHcJt+cbaDV3cgqG26kVf3+0D4lk0UbjdPwi2OpTh2lj7XaeC9yLvcY4ymwwDaK6P+TLrP5aQ==",
+      "binarySha256": "290f96d4f3d789084fac82d9d5e48d7572bc68c3dfffca2480b974a25672e67c"
+    },
+    "toolUrl": "https://registry.npmjs.org/pnpm/-/pnpm-12.30.1.tgz",
+    "platform": "linux",
+    "arch": "x64",
+    "fixtureId": "pnpm-legacy-shrinkwrap-v4",
+    "fixtureHash": "ace931357ccd73c51a9b037826fcba78373d935ea57e93ddbb587fcc708125fb",
+    "command": [
+      "install",
+      "--frozen-lockfile",
+      "--ignore-scripts"
+    ],
+    "status": "incompatible",
+    "exitCode": 1,
+    "beforeHashes": {
+      ".npmrc": "4344b6884ac4c1023afd5347c8a0edcc0a92619aaf40fde9e34c167482685665",
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "<missing>",
+      "pnpm-workspace.yaml": "d115dc6c83ba283a7d17146ad456056f3f70b003edb8c312a52880b48b034001",
+      "shrinkwrap.yaml": "5d072db61014bfb7d96154a8d2538f850adc41a0706463a302cb9194b115612f",
+      "yarn.lock": "<missing>"
+    },
+    "afterHashes": {
+      ".npmrc": "4344b6884ac4c1023afd5347c8a0edcc0a92619aaf40fde9e34c167482685665",
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "<missing>",
+      "pnpm-workspace.yaml": "d115dc6c83ba283a7d17146ad456056f3f70b003edb8c312a52880b48b034001",
+      "shrinkwrap.yaml": "5d072db61014bfb7d96154a8d2538f850adc41a0706463a302cb9194b115612f",
+      "yarn.lock": "<missing>"
+    },
+    "installed": {
+      "is-number": "<missing>"
+    },
+    "requestedDependencies": {
+      "is-number": "7.0.0"
+    },
+    "semantic": false,
+    "semanticMethod": "node-modules",
+    "logPath": "logs/c4828bcd7007830254b303f4d2013d1a65ee544d111f4efdbf3ca18bb79ebd23-a66547e52e3d.log",
+    "createdAt": "2026-12-17T10:01:15.105Z"
+  },
+  {
+    "protocol": "frozen-install-v2",
+    "inputHashes": {
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "88818e6e51b71df8b8120ce055aeb14e3fdccc193f10d1ba65bc0e3b294ed5fc"
+    },
+    "id": "8b1d1b21c82189d315618a9645ed2f95e8983f3b569385ce84c232546c433f3e-fc0c950755ef",
+    "key": "8b1d1b21c82189d315618a9645ed2f95e8983f3b569385ce84c232546c433f3e",
+    "manager": "pnpm",
+    "version": "12.30.0",
+    "actualVersion": "12.30.0",
+    "node": "24.22.3",
+    "nodeIntegrity": "sha256-p+wbN+b/nRh+QZjFtt+aTrHHTdMYBPs7rFXMTOyhrAE=",
+    "nodeArch": "x64",
+    "toolIntegrity": "sha512-p32HTC02ItToUkIa+Gf6fvEJODwkv5YWMQIY6JN9YsUg1qocIL10xbEC2Q+w0OXTrvq6t2WqXslTdq7ly6AhbA==",
+    "native": {
+      "package": "@pnpm/exe.linux-x64",
+      "version": "12.30.0",
+      "metadataUrl": "https://registry.npmjs.org/%40pnpm%2Fexe.linux-x64/12.30.0",
+      "url": "https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.30.0.tgz",
+      "integrity": "sha512-nusSlzuQU6w7kdHjDXnZbaRlPpOKon1qEp+KLNztWKMPt8V8cnTBQ81uPyrqlD8lEDnGdqYKx8tiUhNLq65rAw==",
+      "binarySha256": "22eab9eb6fa4b792adec9989951426ae742b8e0163b9fb42ca5093c0d473b3b4"
+    },
+    "toolUrl": "https://registry.npmjs.org/pnpm/-/pnpm-12.30.0.tgz",
+    "platform": "linux",
+    "arch": "x64",
+    "fixtureId": "pnpm-lock-v9",
+    "fixtureHash": "8c30fb852f2cfc659d26646a8b168d84138dd215f1dded318371ea2139a74dd9",
+    "command": [
+      "install",
+      "--frozen-lockfile",
+      "--ignore-scripts"
+    ],
+    "environment": {
+      "npm_config_auto_install_peers": "true",
+      "npm_config_exclude_links_from_lockfile": "false"
+    },
+    "status": "pass",
+    "exitCode": 0,
+    "beforeHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "88818e6e51b71df8b8120ce055aeb14e3fdccc193f10d1ba65bc0e3b294ed5fc",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "afterHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "88818e6e51b71df8b8120ce055aeb14e3fdccc193f10d1ba65bc0e3b294ed5fc",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "installed": {
+      "is-number": "7.0.0"
+    },
+    "requestedDependencies": {
+      "is-number": "7.0.0"
+    },
+    "semantic": true,
+    "semanticMethod": "node-modules",
+    "frozenControl": {
+      "protocol": "frozen-install-v2",
+      "inputHashes": {
+        "package.json": "310eda135cb267d11cf80fbea1532bae8fb58fc70a261b09f0137d93065dd1b1",
+        "pnpm-lock.yaml": "88818e6e51b71df8b8120ce055aeb14e3fdccc193f10d1ba65bc0e3b294ed5fc"
+      },
+      "id": "55b0dcc1df373a0cf33398acade9476ab4fd7b6504193dfcba51a5318a1a0d07-b35056f07e5a",
+      "key": "55b0dcc1df373a0cf33398acade9476ab4fd7b6504193dfcba51a5318a1a0d07",
+      "manager": "pnpm",
+      "version": "12.30.0",
+      "actualVersion": "12.30.0",
+      "node": "24.22.3",
+      "nodeIntegrity": "sha256-p+wbN+b/nRh+QZjFtt+aTrHHTdMYBPs7rFXMTOyhrAE=",
+      "nodeArch": "x64",
+      "toolIntegrity": "sha512-p32HTC02ItToUkIa+Gf6fvEJODwkv5YWMQIY6JN9YsUg1qocIL10xbEC2Q+w0OXTrvq6t2WqXslTdq7ly6AhbA==",
+      "native": {
+        "package": "@pnpm/exe.linux-x64",
+        "version": "12.30.0",
+        "metadataUrl": "https://registry.npmjs.org/%40pnpm%2Fexe.linux-x64/12.30.0",
+        "url": "https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.30.0.tgz",
+        "integrity": "sha512-nusSlzuQU6w7kdHjDXnZbaRlPpOKon1qEp+KLNztWKMPt8V8cnTBQ81uPyrqlD8lEDnGdqYKx8tiUhNLq65rAw==",
+        "binarySha256": "22eab9eb6fa4b792adec9989951426ae742b8e0163b9fb42ca5093c0d473b3b4"
+      },
+      "toolUrl": "https://registry.npmjs.org/pnpm/-/pnpm-12.30.0.tgz",
+      "platform": "linux",
+      "arch": "x64",
+      "fixtureId": "pnpm-lock-v9:frozen-control",
+      "fixtureHash": "3d72d107313474bbf1e2bda0df52ec438e1cfd9a9127fb236c64b20153bf971b",
+      "command": [
+        "install",
+        "--frozen-lockfile",
+        "--ignore-scripts"
+      ],
+      "environment": {
+        "npm_config_auto_install_peers": "true",
+        "npm_config_exclude_links_from_lockfile": "false"
+      },
+      "status": "incompatible",
+      "exitCode": 1,
+      "beforeHashes": {
+        "npm-shrinkwrap.json": "<missing>",
+        "package-lock.json": "<missing>",
+        "package.json": "310eda135cb267d11cf80fbea1532bae8fb58fc70a261b09f0137d93065dd1b1",
+        "pnpm-lock.yaml": "88818e6e51b71df8b8120ce055aeb14e3fdccc193f10d1ba65bc0e3b294ed5fc",
+        "shrinkwrap.yaml": "<missing>",
+        "yarn.lock": "<missing>"
+      },
+      "afterHashes": {
+        "npm-shrinkwrap.json": "<missing>",
+        "package-lock.json": "<missing>",
+        "package.json": "310eda135cb267d11cf80fbea1532bae8fb58fc70a261b09f0137d93065dd1b1",
+        "pnpm-lock.yaml": "88818e6e51b71df8b8120ce055aeb14e3fdccc193f10d1ba65bc0e3b294ed5fc",
+        "shrinkwrap.yaml": "<missing>",
+        "yarn.lock": "<missing>"
+      },
+      "installed": {
+        "is-number": "<missing>"
+      },
+      "requestedDependencies": {
+        "is-number": "6.0.0"
+      },
+      "semantic": false,
+      "semanticMethod": "node-modules",
+      "logPath": "logs/55b0dcc1df373a0cf33398acade9476ab4fd7b6504193dfcba51a5318a1a0d07-b35056f07e5a.log",
+      "createdAt": "2026-12-17T10:01:19.911Z"
+    },
+    "logPath": "logs/8b1d1b21c82189d315618a9645ed2f95e8983f3b569385ce84c232546c433f3e-fc0c950755ef.log",
+    "createdAt": "2026-12-17T10:01:19.913Z"
+  },
+  {
+    "protocol": "frozen-install-v2",
+    "inputHashes": {
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "5e3f2d4412ae62a0435b775304ec09e5abf662d00c3c73bcb3ef16298e59f3f9"
+    },
+    "id": "1eb6a48aa7e0a439284416d119d06c6bda5947cebd4b5c12d1e4b709aca3e030-f2bdaeb9b410",
+    "key": "1eb6a48aa7e0a439284416d119d06c6bda5947cebd4b5c12d1e4b709aca3e030",
+    "manager": "pnpm",
+    "version": "12.30.0",
+    "actualVersion": "12.30.0",
+    "node": "24.22.3",
+    "nodeIntegrity": "sha256-p+wbN+b/nRh+QZjFtt+aTrHHTdMYBPs7rFXMTOyhrAE=",
+    "nodeArch": "x64",
+    "toolIntegrity": "sha512-p32HTC02ItToUkIa+Gf6fvEJODwkv5YWMQIY6JN9YsUg1qocIL10xbEC2Q+w0OXTrvq6t2WqXslTdq7ly6AhbA==",
+    "native": {
+      "package": "@pnpm/exe.linux-x64",
+      "version": "12.30.0",
+      "metadataUrl": "https://registry.npmjs.org/%40pnpm%2Fexe.linux-x64/12.30.0",
+      "url": "https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.30.0.tgz",
+      "integrity": "sha512-nusSlzuQU6w7kdHjDXnZbaRlPpOKon1qEp+KLNztWKMPt8V8cnTBQ81uPyrqlD8lEDnGdqYKx8tiUhNLq65rAw==",
+      "binarySha256": "22eab9eb6fa4b792adec9989951426ae742b8e0163b9fb42ca5093c0d473b3b4"
+    },
+    "toolUrl": "https://registry.npmjs.org/pnpm/-/pnpm-12.30.0.tgz",
+    "platform": "linux",
+    "arch": "x64",
+    "fixtureId": "pnpm-lock-v5.4",
+    "fixtureHash": "ecb1edf3cdedff19c6ed5d5c5ea8babc6c1a8d5d8fafd058218c3ccb73839ba1",
+    "command": [
+      "install",
+      "--frozen-lockfile",
+      "--ignore-scripts"
+    ],
+    "status": "incompatible",
+    "exitCode": 1,
+    "beforeHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "5e3f2d4412ae62a0435b775304ec09e5abf662d00c3c73bcb3ef16298e59f3f9",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "afterHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "5e3f2d4412ae62a0435b775304ec09e5abf662d00c3c73bcb3ef16298e59f3f9",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "installed": {
+      "is-number": "<missing>"
+    },
+    "requestedDependencies": {
+      "is-number": "7.0.0"
+    },
+    "semantic": false,
+    "semanticMethod": "node-modules",
+    "logPath": "logs/1eb6a48aa7e0a439284416d119d06c6bda5947cebd4b5c12d1e4b709aca3e030-f2bdaeb9b410.log",
+    "createdAt": "2026-12-17T10:01:22.285Z"
+  },
+  {
+    "protocol": "frozen-install-v2",
+    "inputHashes": {
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "fe3950ed138759ebbed9cfee916be8f76a5e9bbfe2b5c19b36fc59f8a2665ee8"
+    },
+    "id": "81eb587df1955c86f007bbf18e620e13065c4d764cc1c7d32c48220c82d08ff8-2a81178007b6",
+    "key": "81eb587df1955c86f007bbf18e620e13065c4d764cc1c7d32c48220c82d08ff8",
+    "manager": "pnpm",
+    "version": "12.30.0",
+    "actualVersion": "12.30.0",
+    "node": "24.22.3",
+    "nodeIntegrity": "sha256-p+wbN+b/nRh+QZjFtt+aTrHHTdMYBPs7rFXMTOyhrAE=",
+    "nodeArch": "x64",
+    "toolIntegrity": "sha512-p32HTC02ItToUkIa+Gf6fvEJODwkv5YWMQIY6JN9YsUg1qocIL10xbEC2Q+w0OXTrvq6t2WqXslTdq7ly6AhbA==",
+    "native": {
+      "package": "@pnpm/exe.linux-x64",
+      "version": "12.30.0",
+      "metadataUrl": "https://registry.npmjs.org/%40pnpm%2Fexe.linux-x64/12.30.0",
+      "url": "https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.30.0.tgz",
+      "integrity": "sha512-nusSlzuQU6w7kdHjDXnZbaRlPpOKon1qEp+KLNztWKMPt8V8cnTBQ81uPyrqlD8lEDnGdqYKx8tiUhNLq65rAw==",
+      "binarySha256": "22eab9eb6fa4b792adec9989951426ae742b8e0163b9fb42ca5093c0d473b3b4"
+    },
+    "toolUrl": "https://registry.npmjs.org/pnpm/-/pnpm-12.30.0.tgz",
+    "platform": "linux",
+    "arch": "x64",
+    "fixtureId": "pnpm-lock-v6",
+    "fixtureHash": "edd6448e86df1228057908002338d7c9f7540a097818bee398dfd46a065c2f16",
+    "command": [
+      "install",
+      "--frozen-lockfile",
+      "--ignore-scripts"
+    ],
+    "environment": {
+      "npm_config_auto_install_peers": "true",
+      "npm_config_exclude_links_from_lockfile": "false"
+    },
+    "status": "incompatible",
+    "exitCode": 1,
+    "beforeHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "fe3950ed138759ebbed9cfee916be8f76a5e9bbfe2b5c19b36fc59f8a2665ee8",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "afterHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "fe3950ed138759ebbed9cfee916be8f76a5e9bbfe2b5c19b36fc59f8a2665ee8",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "installed": {
+      "is-number": "<missing>"
+    },
+    "requestedDependencies": {
+      "is-number": "7.0.0"
+    },
+    "semantic": false,
+    "semanticMethod": "node-modules",
+    "logPath": "logs/81eb587df1955c86f007bbf18e620e13065c4d764cc1c7d32c48220c82d08ff8-2a81178007b6.log",
+    "createdAt": "2026-12-17T10:01:24.618Z"
+  },
+  {
+    "protocol": "frozen-install-v2",
+    "inputHashes": {
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "3d6acb3ce497ed762dd37793632ca8b12a073e8ae0fd4a8c4789282da823642d"
+    },
+    "id": "99378769c7b744e0bf3464a63f89bcea12e6a25d62ada90bb8b7fb88cd674867-fdae1ddf948c",
+    "key": "99378769c7b744e0bf3464a63f89bcea12e6a25d62ada90bb8b7fb88cd674867",
+    "manager": "pnpm",
+    "version": "12.30.0",
+    "actualVersion": "12.30.0",
+    "node": "24.22.3",
+    "nodeIntegrity": "sha256-p+wbN+b/nRh+QZjFtt+aTrHHTdMYBPs7rFXMTOyhrAE=",
+    "nodeArch": "x64",
+    "toolIntegrity": "sha512-p32HTC02ItToUkIa+Gf6fvEJODwkv5YWMQIY6JN9YsUg1qocIL10xbEC2Q+w0OXTrvq6t2WqXslTdq7ly6AhbA==",
+    "native": {
+      "package": "@pnpm/exe.linux-x64",
+      "version": "12.30.0",
+      "metadataUrl": "https://registry.npmjs.org/%40pnpm%2Fexe.linux-x64/12.30.0",
+      "url": "https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.30.0.tgz",
+      "integrity": "sha512-nusSlzuQU6w7kdHjDXnZbaRlPpOKon1qEp+KLNztWKMPt8V8cnTBQ81uPyrqlD8lEDnGdqYKx8tiUhNLq65rAw==",
+      "binarySha256": "22eab9eb6fa4b792adec9989951426ae742b8e0163b9fb42ca5093c0d473b3b4"
+    },
+    "toolUrl": "https://registry.npmjs.org/pnpm/-/pnpm-12.30.0.tgz",
+    "platform": "linux",
+    "arch": "x64",
+    "fixtureId": "pnpm-lock-v5.1",
+    "fixtureHash": "b4bdfb10affdbed1163f60592c3e9ee5c20243a3abef6829e7455291d1ba9d8e",
+    "command": [
+      "install",
+      "--frozen-lockfile",
+      "--ignore-scripts"
+    ],
+    "status": "incompatible",
+    "exitCode": 1,
+    "beforeHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "3d6acb3ce497ed762dd37793632ca8b12a073e8ae0fd4a8c4789282da823642d",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "afterHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "3d6acb3ce497ed762dd37793632ca8b12a073e8ae0fd4a8c4789282da823642d",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "installed": {
+      "is-number": "<missing>"
+    },
+    "requestedDependencies": {
+      "is-number": "7.0.0"
+    },
+    "semantic": false,
+    "semanticMethod": "node-modules",
+    "logPath": "logs/99378769c7b744e0bf3464a63f89bcea12e6a25d62ada90bb8b7fb88cd674867-fdae1ddf948c.log",
+    "createdAt": "2026-12-17T10:01:26.948Z"
+  },
+  {
+    "protocol": "frozen-install-v2",
+    "inputHashes": {
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "285513812a4ee5b00420be373851bebdf2e43c42064465758305aa0653221381"
+    },
+    "id": "aa7cb4e524708d2676d8e459b0b99d0f018868705e897b3657380feb0a1b0e30-a295b055fd5c",
+    "key": "aa7cb4e524708d2676d8e459b0b99d0f018868705e897b3657380feb0a1b0e30",
+    "manager": "pnpm",
+    "version": "12.30.0",
+    "actualVersion": "12.30.0",
+    "node": "24.22.3",
+    "nodeIntegrity": "sha256-p+wbN+b/nRh+QZjFtt+aTrHHTdMYBPs7rFXMTOyhrAE=",
+    "nodeArch": "x64",
+    "toolIntegrity": "sha512-p32HTC02ItToUkIa+Gf6fvEJODwkv5YWMQIY6JN9YsUg1qocIL10xbEC2Q+w0OXTrvq6t2WqXslTdq7ly6AhbA==",
+    "native": {
+      "package": "@pnpm/exe.linux-x64",
+      "version": "12.30.0",
+      "metadataUrl": "https://registry.npmjs.org/%40pnpm%2Fexe.linux-x64/12.30.0",
+      "url": "https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.30.0.tgz",
+      "integrity": "sha512-nusSlzuQU6w7kdHjDXnZbaRlPpOKon1qEp+KLNztWKMPt8V8cnTBQ81uPyrqlD8lEDnGdqYKx8tiUhNLq65rAw==",
+      "binarySha256": "22eab9eb6fa4b792adec9989951426ae742b8e0163b9fb42ca5093c0d473b3b4"
+    },
+    "toolUrl": "https://registry.npmjs.org/pnpm/-/pnpm-12.30.0.tgz",
+    "platform": "linux",
+    "arch": "x64",
+    "fixtureId": "pnpm-lock-v5",
+    "fixtureHash": "d0da47a7436491941e820e8de3ec5a4df7afa6f0b21a1f0ed0842770f7b2ccb5",
+    "command": [
+      "install",
+      "--frozen-lockfile",
+      "--ignore-scripts"
+    ],
+    "status": "incompatible",
+    "exitCode": 1,
+    "beforeHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "285513812a4ee5b00420be373851bebdf2e43c42064465758305aa0653221381",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "afterHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "285513812a4ee5b00420be373851bebdf2e43c42064465758305aa0653221381",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "installed": {
+      "is-number": "<missing>"
+    },
+    "requestedDependencies": {
+      "is-number": "7.0.0"
+    },
+    "semantic": false,
+    "semanticMethod": "node-modules",
+    "logPath": "logs/aa7cb4e524708d2676d8e459b0b99d0f018868705e897b3657380feb0a1b0e30-a295b055fd5c.log",
+    "createdAt": "2026-12-17T10:01:29.339Z"
+  },
+  {
+    "protocol": "frozen-install-v2",
+    "inputHashes": {
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "fb5da6bf6b1c333f3d42c37ffec31d4c373326c48402fd2685493184d63b6df7"
+    },
+    "id": "9f8f85f26e26be4e0aa67d593a65daa3986f2a8ee1e04915b460cc14fb3ef710-a720e1826fb6",
+    "key": "9f8f85f26e26be4e0aa67d593a65daa3986f2a8ee1e04915b460cc14fb3ef710",
+    "manager": "pnpm",
+    "version": "12.30.0",
+    "actualVersion": "12.30.0",
+    "node": "24.22.3",
+    "nodeIntegrity": "sha256-p+wbN+b/nRh+QZjFtt+aTrHHTdMYBPs7rFXMTOyhrAE=",
+    "nodeArch": "x64",
+    "toolIntegrity": "sha512-p32HTC02ItToUkIa+Gf6fvEJODwkv5YWMQIY6JN9YsUg1qocIL10xbEC2Q+w0OXTrvq6t2WqXslTdq7ly6AhbA==",
+    "native": {
+      "package": "@pnpm/exe.linux-x64",
+      "version": "12.30.0",
+      "metadataUrl": "https://registry.npmjs.org/%40pnpm%2Fexe.linux-x64/12.30.0",
+      "url": "https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.30.0.tgz",
+      "integrity": "sha512-nusSlzuQU6w7kdHjDXnZbaRlPpOKon1qEp+KLNztWKMPt8V8cnTBQ81uPyrqlD8lEDnGdqYKx8tiUhNLq65rAw==",
+      "binarySha256": "22eab9eb6fa4b792adec9989951426ae742b8e0163b9fb42ca5093c0d473b3b4"
+    },
+    "toolUrl": "https://registry.npmjs.org/pnpm/-/pnpm-12.30.0.tgz",
+    "platform": "linux",
+    "arch": "x64",
+    "fixtureId": "pnpm-lock-v5.2",
+    "fixtureHash": "43c60a332bc122e0e886b7c1ae717404784f255777b249548e178533982288eb",
+    "command": [
+      "install",
+      "--frozen-lockfile",
+      "--ignore-scripts"
+    ],
+    "status": "incompatible",
+    "exitCode": 1,
+    "beforeHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "fb5da6bf6b1c333f3d42c37ffec31d4c373326c48402fd2685493184d63b6df7",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "afterHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "fb5da6bf6b1c333f3d42c37ffec31d4c373326c48402fd2685493184d63b6df7",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "installed": {
+      "is-number": "<missing>"
+    },
+    "requestedDependencies": {
+      "is-number": "7.0.0"
+    },
+    "semantic": false,
+    "semanticMethod": "node-modules",
+    "logPath": "logs/9f8f85f26e26be4e0aa67d593a65daa3986f2a8ee1e04915b460cc14fb3ef710-a720e1826fb6.log",
+    "createdAt": "2026-12-17T10:01:31.768Z"
+  },
+  {
+    "protocol": "frozen-install-v2",
+    "inputHashes": {
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "fba10415bdb3a94a007223eef25742d89764fea8dd8b3041d59fa9c1558dbd65"
+    },
+    "id": "06b006c659d25737185a0a62acf346ed4f5331b453ce640b1401b27835558fa6-028060494227",
+    "key": "06b006c659d25737185a0a62acf346ed4f5331b453ce640b1401b27835558fa6",
+    "manager": "pnpm",
+    "version": "12.30.0",
+    "actualVersion": "12.30.0",
+    "node": "24.22.3",
+    "nodeIntegrity": "sha256-p+wbN+b/nRh+QZjFtt+aTrHHTdMYBPs7rFXMTOyhrAE=",
+    "nodeArch": "x64",
+    "toolIntegrity": "sha512-p32HTC02ItToUkIa+Gf6fvEJODwkv5YWMQIY6JN9YsUg1qocIL10xbEC2Q+w0OXTrvq6t2WqXslTdq7ly6AhbA==",
+    "native": {
+      "package": "@pnpm/exe.linux-x64",
+      "version": "12.30.0",
+      "metadataUrl": "https://registry.npmjs.org/%40pnpm%2Fexe.linux-x64/12.30.0",
+      "url": "https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.30.0.tgz",
+      "integrity": "sha512-nusSlzuQU6w7kdHjDXnZbaRlPpOKon1qEp+KLNztWKMPt8V8cnTBQ81uPyrqlD8lEDnGdqYKx8tiUhNLq65rAw==",
+      "binarySha256": "22eab9eb6fa4b792adec9989951426ae742b8e0163b9fb42ca5093c0d473b3b4"
+    },
+    "toolUrl": "https://registry.npmjs.org/pnpm/-/pnpm-12.30.0.tgz",
+    "platform": "linux",
+    "arch": "x64",
+    "fixtureId": "pnpm-lock-v5.3",
+    "fixtureHash": "50ef45f729117b928aed819fdac5dba3950f3d7eaf597456d43c4b433ee0daad",
+    "command": [
+      "install",
+      "--frozen-lockfile",
+      "--ignore-scripts"
+    ],
+    "status": "incompatible",
+    "exitCode": 1,
+    "beforeHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "fba10415bdb3a94a007223eef25742d89764fea8dd8b3041d59fa9c1558dbd65",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "afterHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "fba10415bdb3a94a007223eef25742d89764fea8dd8b3041d59fa9c1558dbd65",
+      "shrinkwrap.yaml": "<missing>",
+      "yarn.lock": "<missing>"
+    },
+    "installed": {
+      "is-number": "<missing>"
+    },
+    "requestedDependencies": {
+      "is-number": "7.0.0"
+    },
+    "semantic": false,
+    "semanticMethod": "node-modules",
+    "logPath": "logs/06b006c659d25737185a0a62acf346ed4f5331b453ce640b1401b27835558fa6-028060494227.log",
+    "createdAt": "2026-12-17T10:01:34.151Z"
+  },
+  {
+    "protocol": "frozen-install-v2",
+    "inputHashes": {
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "shrinkwrap.yaml": "679ab56747eebf235f2eca77806bf6630a8cc218dab967b470a84a4cd8ab088d"
+    },
+    "id": "d4bdc26989d74d30814c0b823e4652390a0e89b1572b5db2cf1524077e39698d-8800046e018b",
+    "key": "d4bdc26989d74d30814c0b823e4652390a0e89b1572b5db2cf1524077e39698d",
+    "manager": "pnpm",
+    "version": "12.30.0",
+    "actualVersion": "12.30.0",
+    "node": "24.22.3",
+    "nodeIntegrity": "sha256-p+wbN+b/nRh+QZjFtt+aTrHHTdMYBPs7rFXMTOyhrAE=",
+    "nodeArch": "x64",
+    "toolIntegrity": "sha512-p32HTC02ItToUkIa+Gf6fvEJODwkv5YWMQIY6JN9YsUg1qocIL10xbEC2Q+w0OXTrvq6t2WqXslTdq7ly6AhbA==",
+    "native": {
+      "package": "@pnpm/exe.linux-x64",
+      "version": "12.30.0",
+      "metadataUrl": "https://registry.npmjs.org/%40pnpm%2Fexe.linux-x64/12.30.0",
+      "url": "https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.30.0.tgz",
+      "integrity": "sha512-nusSlzuQU6w7kdHjDXnZbaRlPpOKon1qEp+KLNztWKMPt8V8cnTBQ81uPyrqlD8lEDnGdqYKx8tiUhNLq65rAw==",
+      "binarySha256": "22eab9eb6fa4b792adec9989951426ae742b8e0163b9fb42ca5093c0d473b3b4"
+    },
+    "toolUrl": "https://registry.npmjs.org/pnpm/-/pnpm-12.30.0.tgz",
+    "platform": "linux",
+    "arch": "x64",
+    "fixtureId": "pnpm-legacy-shrinkwrap-v3",
+    "fixtureHash": "e794d9bdc7cf680854babb065a72502aa8505e46e6b68f9f63ba29803518282b",
+    "command": [
+      "install",
+      "--frozen-lockfile",
+      "--ignore-scripts"
+    ],
+    "status": "incompatible",
+    "exitCode": 1,
+    "beforeHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "<missing>",
+      "shrinkwrap.yaml": "679ab56747eebf235f2eca77806bf6630a8cc218dab967b470a84a4cd8ab088d",
+      "yarn.lock": "<missing>"
+    },
+    "afterHashes": {
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "<missing>",
+      "shrinkwrap.yaml": "679ab56747eebf235f2eca77806bf6630a8cc218dab967b470a84a4cd8ab088d",
+      "yarn.lock": "<missing>"
+    },
+    "installed": {
+      "is-number": "<missing>"
+    },
+    "requestedDependencies": {
+      "is-number": "7.0.0"
+    },
+    "semantic": false,
+    "semanticMethod": "node-modules",
+    "logPath": "logs/d4bdc26989d74d30814c0b823e4652390a0e89b1572b5db2cf1524077e39698d-8800046e018b.log",
+    "createdAt": "2026-12-17T10:01:36.451Z"
+  },
+  {
+    "protocol": "frozen-install-v2",
+    "inputHashes": {
+      ".npmrc": "4344b6884ac4c1023afd5347c8a0edcc0a92619aaf40fde9e34c167482685665",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-workspace.yaml": "d115dc6c83ba283a7d17146ad456056f3f70b003edb8c312a52880b48b034001",
+      "shrinkwrap.yaml": "5d072db61014bfb7d96154a8d2538f850adc41a0706463a302cb9194b115612f"
+    },
+    "id": "6fcde1e6246ee7f66a872ec2c16bc904938b25c090a480cf8c029826b007309e-ab4dd59edd63",
+    "key": "6fcde1e6246ee7f66a872ec2c16bc904938b25c090a480cf8c029826b007309e",
+    "manager": "pnpm",
+    "version": "12.30.0",
+    "actualVersion": "12.30.0",
+    "node": "24.22.3",
+    "nodeIntegrity": "sha256-p+wbN+b/nRh+QZjFtt+aTrHHTdMYBPs7rFXMTOyhrAE=",
+    "nodeArch": "x64",
+    "toolIntegrity": "sha512-p32HTC02ItToUkIa+Gf6fvEJODwkv5YWMQIY6JN9YsUg1qocIL10xbEC2Q+w0OXTrvq6t2WqXslTdq7ly6AhbA==",
+    "native": {
+      "package": "@pnpm/exe.linux-x64",
+      "version": "12.30.0",
+      "metadataUrl": "https://registry.npmjs.org/%40pnpm%2Fexe.linux-x64/12.30.0",
+      "url": "https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.30.0.tgz",
+      "integrity": "sha512-nusSlzuQU6w7kdHjDXnZbaRlPpOKon1qEp+KLNztWKMPt8V8cnTBQ81uPyrqlD8lEDnGdqYKx8tiUhNLq65rAw==",
+      "binarySha256": "22eab9eb6fa4b792adec9989951426ae742b8e0163b9fb42ca5093c0d473b3b4"
+    },
+    "toolUrl": "https://registry.npmjs.org/pnpm/-/pnpm-12.30.0.tgz",
+    "platform": "linux",
+    "arch": "x64",
+    "fixtureId": "pnpm-legacy-shrinkwrap-v4",
+    "fixtureHash": "ace931357ccd73c51a9b037826fcba78373d935ea57e93ddbb587fcc708125fb",
+    "command": [
+      "install",
+      "--frozen-lockfile",
+      "--ignore-scripts"
+    ],
+    "status": "incompatible",
+    "exitCode": 1,
+    "beforeHashes": {
+      ".npmrc": "4344b6884ac4c1023afd5347c8a0edcc0a92619aaf40fde9e34c167482685665",
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "<missing>",
+      "pnpm-workspace.yaml": "d115dc6c83ba283a7d17146ad456056f3f70b003edb8c312a52880b48b034001",
+      "shrinkwrap.yaml": "5d072db61014bfb7d96154a8d2538f850adc41a0706463a302cb9194b115612f",
+      "yarn.lock": "<missing>"
+    },
+    "afterHashes": {
+      ".npmrc": "4344b6884ac4c1023afd5347c8a0edcc0a92619aaf40fde9e34c167482685665",
+      "npm-shrinkwrap.json": "<missing>",
+      "package-lock.json": "<missing>",
+      "package.json": "cc050a45ae6f5e106954ddfd6dae20dceea2d2539ec426eb9654c4b857aa50fc",
+      "pnpm-lock.yaml": "<missing>",
+      "pnpm-workspace.yaml": "d115dc6c83ba283a7d17146ad456056f3f70b003edb8c312a52880b48b034001",
+      "shrinkwrap.yaml": "5d072db61014bfb7d96154a8d2538f850adc41a0706463a302cb9194b115612f",
+      "yarn.lock": "<missing>"
+    },
+    "installed": {
+      "is-number": "<missing>"
+    },
+    "requestedDependencies": {
+      "is-number": "7.0.0"
+    },
+    "semantic": false,
+    "semanticMethod": "node-modules",
+    "logPath": "logs/6fcde1e6246ee7f66a872ec2c16bc904938b25c090a480cf8c029826b007309e-ab4dd59edd63.log",
+    "createdAt": "2026-12-17T10:01:38.848Z"
   }
 ]
