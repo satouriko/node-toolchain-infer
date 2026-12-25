@@ -985,6 +985,7 @@ Historical results are retained without changing their original outcomes. Daily 
 | pnpm@12.3.4 | 2026-09-09T10:30:15.124Z | pass: 1, incompatible: 8 | historical measurement | [receipt](checks/15120cde6da1bccbead1184834853105d62a2502ace95816aa857943bdcd5c98.json) |
 | pnpm@12.30.0 | 2026-12-17T10:01:15.650Z | pass: 1, incompatible: 8 | 0 | [receipt](checks/8e2cd3cd160901b70acabfd4bc4c9b09e1ba1c8af4928c791e4d3a011bb2a09b.json) |
 | pnpm@12.30.1 | 2026-12-17T10:00:47.710Z | pass: 1, incompatible: 8 | 0 | [receipt](checks/f47e29d2295f3da7d3dcd622a75077bee2ca562008514b0f1f58387205b4271d.json) |
+| pnpm@12.31.0 | 2026-12-25T10:44:23.038Z | pass: 1, incompatible: 8 | 0 | [receipt](checks/792e7553dd2d81b6544d3d89fd90941efe655a6a308c957c0ec1f37beb151e78.json) |
 | pnpm@12.4.0 | 2026-09-09T10:30:17.688Z | incompatible: 8, pass: 1 | historical measurement | [receipt](checks/03d8d62779871e725d02478b1b0be132c56c07c36db9eb371640296e9677ad5d.json) |
 | pnpm@12.4.1 | 2026-09-11T08:08:41.996Z | pass: 1, incompatible: 8 | 0 | [receipt](checks/b00c7d088cc39c6a3fb3cf09d2dc663af775028ead2917bc5826e542d9f89cb6.json) |
 | pnpm@12.4.2 | 2026-09-16T08:41:39.979Z | pass: 1, incompatible: 8 | 0 | [receipt](checks/4fc937266ccbe0a8eb820d57c486e97859d1b4373684958801adc80b39a351a3.json) |
