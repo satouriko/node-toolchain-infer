@@ -1,0 +1,23 @@
+/opt/hostedtoolcache/node/24.24.0/x64/bin/node /tmp/toolchain-releases-Dd55W4/tools/pnpm-10.34.11/node_modules/pnpm/bin/pnpm.cjs install --frozen-lockfile --ignore-scripts
+[Fixture environment] {"npm_config_auto_install_peers":"true","npm_config_exclude_links_from_lockfile":"false"}
+Lockfile is up to date, resolution step is skipped
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Packages: +1
++
+Progress: resolved 1, reused 0, downloaded 1, added 1, done
+
+dependencies:
++ is-number 7.0.0
+
+Done in 492ms using pnpm v10.34.11
+
+[Contradictory manifest control]
+{
+  "name": "compatibility-fixture",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "is-number": "6.0.0"
+  }
+}
+Result: incompatible; logs/53f2c5dbe78188281fbe5f75ca2214aa5e7e0691b13f2d4acf85dce4a318829b-12caf42ec202.log
